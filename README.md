@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3c72,100:2a5298&height=200&section=header&text=Pakut%20Sing%20Jawala&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Programmer%20%26%20IT%20Support&descAlignY=58&descSize=18" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3c72,100:2a5298&height=200&section=header&text=Pakut%20Sing%20Jawala&fontSize=48&fontColor=ffffff&fontAlignY=40" alt="header" />
 </p>
 
 <p align="center">
@@ -74,10 +74,6 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=pakut12&theme=tokyonight&hide_border=true" height="170" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pakut12&theme=tokyo-night&hide_border=true&area=true" width="95%" />
 </p>
 
 ---
